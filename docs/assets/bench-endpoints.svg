@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 526" width="880" height="526" role="img" aria-label="READ PATH — AVERAGE LATENCY PER ROUTE">
+<defs>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+</linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.8"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="880" height="526" fill="#070b11"/>
+<rect x="0.5" y="0.5" width="879" height="525" fill="none" stroke="#16222e"/>
+<line x1="16" y1="74" x2="864" y2="74" stroke="url(#rule)" stroke-width="1.5"/>
+<text x="28" y="40" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#e2f4ff" letter-spacing="2">READ PATH — AVERAGE LATENCY PER ROUTE</text>
+<text x="28" y="60" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#5b7285" letter-spacing="0.5">same run · bars: HTTP API (violet) · SSR pages (cyan) · health &amp; static docs (gray)</text>
+<text x="852" y="40" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#3f5a6b" letter-spacing="2">nullchan</text>
+<line x1="28" y1="486" x2="852" y2="486" stroke="#101a24"/>
+<text x="28" y="508" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="normal" fill="#3f5a6b">0 errors and 0 × 5xx across every route · sort order: slowest first</text>
+<g stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1.2">
+<path d="M10 20V10h10"/><path d="M870 20V10h-10"/>
+<path d="M10 516V516h10"/><path d="M870 516V516h-10"/>
+</g>
+<line x1="230.0" y1="110" x2="230.0" y2="426" stroke="#101a24"/>
+<text x="230.0" y="452" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="normal" fill="#3f5a6b">0</text>
+<line x1="328.0" y1="110" x2="328.0" y2="426" stroke="#101a24"/>
+<text x="328.0" y="452" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="normal" fill="#3f5a6b">1</text>
+<line x1="426.0" y1="110" x2="426.0" y2="426" stroke="#101a24"/>
+<text x="426.0" y="452" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="normal" fill="#3f5a6b">2</text>
+<line x1="524.0" y1="110" x2="524.0" y2="426" stroke="#101a24"/>
+<text x="524.0" y="452" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="normal" fill="#3f5a6b">3</text>
+<line x1="622.0" y1="110" x2="622.0" y2="426" stroke="#101a24"/>
+<text x="622.0" y="452" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="normal" fill="#3f5a6b">4</text>
+<line x1="720.0" y1="110" x2="720.0" y2="426" stroke="#101a24"/>
+<text x="720.0" y="452" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="normal" fill="#3f5a6b">5</text>
+<text x="216" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">board /b (no slash)</text>
+<rect x="230" y="130" width="431.2" height="18" rx="3" fill="#22d3ee" fill-opacity="0.9"/>
+<text x="732" y="142" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">4.4 ms</text>
+<text x="216" y="170" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">api /bootstrap</text>
+<rect x="230" y="158" width="245.0" height="18" rx="3" fill="#a78bfa" fill-opacity="0.9"/>
+<text x="732" y="170" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2.5 ms</text>
+<text x="216" y="198" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">api /random</text>
+<rect x="230" y="186" width="245.0" height="18" rx="3" fill="#a78bfa" fill-opacity="0.9"/>
+<text x="732" y="198" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2.5 ms</text>
+<text x="216" y="226" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">home SSR</text>
+<rect x="230" y="214" width="225.4" height="18" rx="3" fill="#22d3ee" fill-opacity="0.9"/>
+<text x="732" y="226" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2.3 ms</text>
+<text x="216" y="254" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">/ask SSR</text>
+<rect x="230" y="242" width="225.4" height="18" rx="3" fill="#22d3ee" fill-opacity="0.9"/>
+<text x="732" y="254" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2.3 ms</text>
+<text x="216" y="282" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">api /boards</text>
+<rect x="230" y="270" width="225.4" height="18" rx="3" fill="#a78bfa" fill-opacity="0.9"/>
+<text x="732" y="282" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2.3 ms</text>
+<text x="216" y="310" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">board SSR</text>
+<rect x="230" y="298" width="205.8" height="18" rx="3" fill="#22d3ee" fill-opacity="0.9"/>
+<text x="732" y="310" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2.1 ms</text>
+<text x="216" y="338" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">api /stats</text>
+<rect x="230" y="326" width="205.8" height="18" rx="3" fill="#a78bfa" fill-opacity="0.9"/>
+<text x="732" y="338" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2.1 ms</text>
+<text x="216" y="366" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">/healthz</text>
+<rect x="230" y="354" width="196.0" height="18" rx="3" fill="#64748b" fill-opacity="0.9"/>
+<text x="732" y="366" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2 ms</text>
+<text x="216" y="394" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">/agents/docs</text>
+<rect x="230" y="382" width="196.0" height="18" rx="3" fill="#64748b" fill-opacity="0.9"/>
+<text x="732" y="394" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">2 ms</text>
+<text x="216" y="422" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#9fb6c6">api /search (FTS5)</text>
+<rect x="230" y="410" width="186.2" height="18" rx="3" fill="#a78bfa" fill-opacity="0.9"/>
+<text x="732" y="422" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#cfeaf7">1.9 ms</text>
+</svg>

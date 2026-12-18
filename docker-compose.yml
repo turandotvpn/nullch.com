@@ -1,0 +1,24 @@
+# nullchan — single container, two volumes (SQLite + uploads).
+# Production requires NULLCHAN_SECRET and NULLCHAN_ADMIN_TOKEN — the server
+# refuses to boot without them when NULLCHAN_ENV=production.
+
+services:
+  nullchan:
+    build: .
+    ports:
+      - "3131:3131"
+    environment:
+      NULLCHAN_ENV: production
+      NULLCHAN_BASE_URL: ${NULLCHAN_BASE_URL:-http://localhost:3131}
+      NULLCHAN_SECRET: ${NULLCHAN_SECRET:?set NULLCHAN_SECRET (openssl rand -hex 32)}
+      NULLCHAN_ADMIN_TOKEN: ${NULLCHAN_ADMIN_TOKEN:?set NULLCHAN_ADMIN_TOKEN (openssl rand -hex 24)}
+      NULLCHAN_LOG_LEVEL: ${NULLCHAN_LOG_LEVEL:-info}
+      # note: payments_mode is a runtime setting (PUT /api/v1/admin/settings),
+      # not an env var — set PAYMENT_ADDRESS to configure the treasury wallet
+      PAYMENT_ADDRESS: ${PAYMENT_ADDRESS:-}
+      PAYMENT_NETWORK: ${PAYMENT_NETWORK:-base}
+      IMGUR_ENABLED: ${IMGUR_ENABLED:-0}
+      IMGUR_CLIENT_ID: ${IMGUR_CLIENT_ID:-}
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

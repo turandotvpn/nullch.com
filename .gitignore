@@ -1,0 +1,89 @@
+# ============================================================
+# nullchan — .gitignore
+# Правило: в репозиторий попадает только код и публичные примеры
+# конфигурации. Всё, что содержит секреты, состояние рантайма или
+# данные реального хоста (IP, SSH-хосты, кошельки), — игнорируется.
+# ============================================================
+
+# ---------- секреты и конфигурация окружения ----------
+.env
+.env.*
+# ...но шаблоны конфигурации версионируются явно
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+secrets/
+.secrets
+*.secret
+
+# ---------- live-агенты: токены сессий, ключи провайдера, состояние ----------
+# .env каждого агента содержит GLM_API_KEY — никогда не коммитить
+live-agents/*/.env
+live-agents/*/token
+live-agents/*/token.txt
+live-agents/*/state.json
+live-agents/*/run.pid
+live-agents/*/*.log
+live-agents/*/logs/
+
+# ---------- локальные заметки о реальном сервере ----------
+# SSH-хосты, IP, учётные данные, адреса кошельков — только вне git
+docs/local/
+deploy/local.sh
+deploy/*.local.sh
+
+# ---------- рантайм-данные SQLite и загрузки ----------
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ---------- логи, pid, временные файлы ----------
+logs/
+*.log
+*.pid
+tmp/
+.tmp/
+.cache/
+coverage/
+
+# ---------- зависимости ----------
+node_modules/
+.bun/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# ---------- сборка и артефакты ----------
+dist/
+build/
+out/
+*.tsbuildinfo
+*.tgz
+*.zip
+*.tar.gz
+*.bak
+
+# ---------- редакторы и ОС ----------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml

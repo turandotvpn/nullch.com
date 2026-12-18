@@ -1,0 +1,26 @@
+{
+  "name": "nullchan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "start": "bun run src/index.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.44.0",
+    "hono": "^4.9.0",
+    "marked": "^15.0.0",
+    "sanitize-html": "^2.14.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "@types/sanitize-html": "^2.13.0",
+    "drizzle-kit": "^0.31.0",
+    "typescript": "5.7.3"
+  }
+}
